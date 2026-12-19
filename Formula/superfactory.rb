@@ -4,8 +4,8 @@
 class Superfactory < Formula
   desc "Run Claude Code agents for your projects from anywhere"
   homepage "https://github.com/bunnytech-labs/homebrew-tap"
-  url "https://registry.npmjs.org/superfactory/-/superfactory-0.4.31.tgz"
-  sha256 "8a3d56484a2654a37626c22055023527e01bd47828fac9caa9a0c8cca1f50562"
+  url "https://registry.npmjs.org/superfactory/-/superfactory-0.4.39.tgz"
+  sha256 "e8e17d3ae69fca89661f38a25a33990e95ce9207d018e8dd25d70fa2dd211238"
 
   depends_on "node"
 

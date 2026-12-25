@@ -3,8 +3,8 @@
 # `bun run release:desktop --publish-public <dir>`, which writes its version and sha256 for the .dmg it put on
 # the tap's release v<version>.
 cask "superfactory-app" do
-  version "0.4.55"
-  sha256 "2b14ea9154ba4c5b16df53e90cea1797de42bfa76e697d95573d7e6918142339"
+  version "0.4.56"
+  sha256 "ba66440103ca914ed4a0a265f56d67942d60722f646b9699e438b0b28941e706"
 
   url "https://github.com/bunnytech-labs/homebrew-tap/releases/download/v#{version}/Superfactory_#{version}_aarch64.dmg"
   name "Superfactory"
